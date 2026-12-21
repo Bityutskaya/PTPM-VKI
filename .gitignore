@@ -1,0 +1,49 @@
+# --- PyCharm / JetBrains ---
+.idea/
+*.iml
+*.iws
+
+# --- Виртуальные окружения (Virtualenv / venv) ---
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.Python
+pip-selfcheck.json
+pyvenv.cfg
+
+# --- Кэш и скомпилированные файлы Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Переменные окружения и секреты ---
+.env
+.env.local
+.env.*.local
+
+# --- Сборка и дистрибутивы ---
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# --- Логи и базы данных разработки ---
+*.log
+*.sqlite3
+*.db
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+
+# --- Системные файлы ОС ---
+.DS_Store
+Thumbs.db

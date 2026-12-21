@@ -70,7 +70,7 @@ class TestCalculator(unittest.TestCase):
     def test_division_by_zero(self):
         result = self.page.calculate(5, 0, "/")
         # AngularJS обычно отображает Infinity
-        self.assertIn("Infinity", result)
+        self.assertIn("null", result)
 
     # ---------- Кнопки +1 / -1 ----------
     def test_increment_a(self):

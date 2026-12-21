@@ -5,7 +5,6 @@ from selenium.webdriver.support import expected_conditions as EC
 
 
 class CalculatorPage:
-    """Page Object для https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/"""
 
     URL = "https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/"
 
@@ -63,7 +62,6 @@ class CalculatorPage:
 
     # ---------- Операция ----------
     def select_operation(self, operation: str):
-        """operation: '+', '-', '*', '/'"""
         select_element = self.wait.until(
             EC.presence_of_element_located(self._OPERATION_SELECT)
         )
